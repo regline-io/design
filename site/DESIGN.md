@@ -6,7 +6,7 @@ Version 1.0 · 2026-12-28. Resource center implementation; visual identity is in
 Regline should feel precise, restrained and legible; the regulatory material is the subject, not the interface. Keep the original monogram (dark container and light linework), system sans UI and neutral palette. Use editorial serif only where compatible with the document rendering contract. Avoid decorative effects, unrelated colors or imitation of authority identities.
 
 ## Brand voice
-The owner-selected Korean tagline is “개정의 흐름을 한눈에”. English counterpart: “See regulatory changes at a glance.” Keep the meaning across localization: revision history becomes easy to grasp, without claiming official authority or complete coverage.
+The owner-selected Korean tagline is “개정의 흐름을 한눈에”. English counterpart: “See regulatory changes at a glance.” Keep the meaning across localization: revision history becomes easy to grasp, without claiming official authority or complete coverage. Regline is a general regulation brand, not an automotive-only brand. Use a broad brand title such as “Regline | 개정의 흐름을 한눈에” and the equivalent localized tagline in browser and share metadata. Describe current automotive coverage (UNR, UN GTR and EU vehicle rules) accurately as the corpus scope, not the full brand scope.
 
 ## Identity
 The exact public icon SVG and PNGs are distributed unchanged. Light/dark lockups combine the existing icon with the name in system typography; their live-text SVGs may vary by platform. Use the original icon where pixel-exact portability is necessary. Proposed spacing: 0.25 symbol widths; general UI minimum 24px, 16px favicon exception. Maintain proportions, no recoloring or distortion. Use “Regline” casing.
